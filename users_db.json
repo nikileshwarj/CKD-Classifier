@@ -1,0 +1,18 @@
+{
+  "patients": {
+    "adhishksendll": {
+      "id": "PAT001",
+      "password": "ef797c8118f02dfb649607dd5d3f8c7623048c9c063d532cc95c5ed7a898a64f",
+      "name": "adhish k senthil",
+      "age": 20
+    }
+  },
+  "doctors": {
+    "drrajv": {
+      "id": "DOC001",
+      "password": "ef797c8118f02dfb649607dd5d3f8c7623048c9c063d532cc95c5ed7a898a64f",
+      "name": "rajvickram",
+      "specialization": "Pediatrician"
+    }
+  }
+}
